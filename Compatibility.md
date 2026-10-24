@@ -19,7 +19,6 @@ Use the links and package layout in [Installation and updating](Installation-and
 | Mod or category | Integration or practical advice |
 |---|---|
 | SAIN | Required. Disable SAIN extraction when ORBIT is responsible for extraction. SAIN's vanilla Scav switch and ORBIT's vanilla Scav switch have different purposes. See [bot control](Bot-control-and-factions). |
-| SAIN forks, including zzap | ORBIT uses SAIN's plugin identity, brain behaviour and personality API. Keeping those interfaces can allow a fork to work, but this wiki does not certify every fork release. Keep a known-working backup. Added combat behaviours and fork-specific extraction settings need separate testing. |
 | Bot Healing Fixes | An explicit compatibility guard skips its medicine routine while a bot is in native Ghost. Awake healing remains the mod's responsibility. An unrecognized API must not be assumed supported. See below. |
 | Raid Review | Optional. ORBIT exposes telemetry and can include RR data in a debug ZIP. A portable RR archive is requested only when the installed RR exposes the export feature. Older RR builds can have different display support. |
 | Fika | Use the matching optional ORBIT Fika addon on every game instance involved. See [Fika](Fika). The ordinary server process is not a bot host. |

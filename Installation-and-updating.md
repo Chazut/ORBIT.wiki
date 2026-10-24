@@ -34,7 +34,7 @@ For a remote server, put the server part on that machine and the client part on 
 
 ## SAIN setup
 
-Turn **SAIN Extract Behavior OFF** so it does not compete with ORBIT's extraction. In the SAIN web UI this is under **Global Settings > General > Extract**. Save the selected SAIN preset. Menu wording can differ in forks.
+Turn **SAIN Extract Behavior OFF** so it does not compete with ORBIT's extraction. In the SAIN web UI this is under **Global Settings > General > Extract**. Save the selected SAIN preset.
 
 SAIN chooses personalities; ORBIT reads them. You can keep your preferred SAIN combat difficulty and personality distribution. A preset that assigns only a few personality types will naturally produce less variety in ORBIT. Changing ORBIT's personality values does not change SAIN's aiming or reaction times.
 
