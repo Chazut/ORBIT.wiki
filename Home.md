@@ -4,7 +4,7 @@
 
 **Objective-driven Raid Bot Intelligence Tactics** gives bots plans for their raid: travel as a squad, search useful places, loot, upgrade equipment and leave through an extract. Ghost Mode keeps distant activity running while reducing the cost of the bots' physical simulation.
 
-This wiki covers **3.0.0-beta.9 for SPT 4.1.x**, including its client, server configuration and optional Fika addon. It describes the code in [the 3.0 branch at c628448](https://github.com/Chazut/ORBIT/tree/c6284485bb7f0842a27702d680674c1b13e50815). It is not a claim that 3.0 is a finished stable release. Older public releases can lack features shown here.
+This wiki covers **ORBIT 3.0 for SPT 4.1.x**, including its client, server configuration and optional Fika addon. Technical explanations and default-value tables remain pinned to [the beta 9 snapshot at c628448](https://github.com/Chazut/ORBIT/tree/c6284485bb7f0842a27702d680674c1b13e50815); each feature page lists its source references. Check your installed version and its changelog for later fixes.
 
 ## Start here
 
@@ -20,6 +20,7 @@ This wiki covers **3.0.0-beta.9 for SPT 4.1.x**, including its client, server co
 | Add a room for bots to rush | [Door capture](Door-capture) |
 | Find built-in Rush candidates | [Map and Rush catalogue](Map-and-rush-catalogue) |
 | Understand the implementation | [Technical architecture](Technical-architecture) and the deep dive on each feature page |
+| Learn about the developer, AI usage and ORBIT's origins | [About ORBIT](About-ORBIT) |
 
 ## Feature guide
 
@@ -58,7 +59,8 @@ There is no promise of a fixed FPS gain or universal compatibility with every mo
 - [Releases](https://github.com/Chazut/ORBIT/releases), checking the version and SPT target before downloading
 - [Issues](https://github.com/Chazut/ORBIT/issues)
 - [ORBIT Discord thread](https://discord.com/channels/875684761291599922/1509314495019745451)
-- [License and credits](https://github.com/Chazut/ORBIT/blob/c6284485bb7f0842a27702d680674c1b13e50815/LICENSE)
+- [About ORBIT, project history and credits](About-ORBIT)
+- [License](https://github.com/Chazut/ORBIT/blob/c6284485bb7f0842a27702d680674c1b13e50815/LICENSE)
 
 ## Terms used here
 

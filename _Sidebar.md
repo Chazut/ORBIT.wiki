@@ -1,4 +1,4 @@
-**ORBIT 3.0 beta 9**
+**ORBIT 3.0**
 
 **Start here**
 
@@ -49,3 +49,7 @@
 - [Debug reports and Raid Review](Debug-reports-and-Raid-Review)
 - [Doors and navigation](Doors-and-navigation)
 - [Technical architecture](Technical-architecture)
+
+**About the project**
+
+- [About ORBIT](About-ORBIT)
